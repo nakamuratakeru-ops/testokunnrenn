@@ -1,0 +1,178 @@
+@charset "UTF-8";
+
+/* 共通部分 */
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family:
+    "Hiragino Kaku Gothic ProN", "Hiragino Sans", "BIZ UDPGothic", sans-serif;
+  line-height: 1.7;
+  color: rgb(0, 0, 0);
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+/* レイアウト */
+.wrapper {
+  max-width: 1120px;
+  margin: auto;
+  padding: 0 1.5rem;
+}
+.align-center {
+  text-align: center;
+}
+/* 見出し */
+.font-english {
+  font-family: "Philosopher", sans-serif;
+  font-weight: normal;
+}
+.page-title,
+.heading-large {
+  font-size: 3rem;
+  text-align: center;
+}
+.page-title {
+  margin-top: 2rem;
+  line-height: 1.4;
+}
+.heading-large {
+  margin-bottom: 1rem;
+}
+/* ボタン */
+.btn {
+  display: inline-block;
+  font-size: 1.5rem;
+  background-color: #0bd;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  transition: 0.5s;
+}
+.btn:hover {
+  background-color: #0090aa;
+  scale: 1.2 1.5;
+  rotate: -5deg;
+}
+/* ヘッダー */
+.page-header {
+  padding-top: 5rem;
+}
+.logo {
+  width: 210px;
+}
+.main-nav {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  font-size: 1.5rem;
+  list-style: none;
+}
+.main-nav a {
+  color: #432;
+}
+.main-nav a:hover {
+  color: #0bd;
+}
+/* ヘッダーカバー画像 */
+.cover {
+  background-size: cover;
+  background-position: center bottom;
+  height: 800px;
+}
+.sub-cover {
+  background-size: cover;
+  background-position: center bottom;
+  height: 528px;
+  margin-bottom: 3rem;
+}
+/* HOME */
+.cover-home {
+  background-image: url(../images/cafe.jpg);
+}
+.about {
+  max-width: 736px;
+  padding: 0 1.5rem;
+  margin: 3rem auto 0;
+}
+.about p {
+  margin-bottom: 3rem;
+}
+/* NEWS */
+.cover-news {
+  background-image: url(../images/news.jpg);
+}
+/* フッター */
+.page-footer {
+  background-image: url(../images/footer.png);
+  background-size: cover;
+  /* 1. 画像の上端を基準に合わせる（これで下側がはみ出ます） */
+  background-position: center top;
+
+  /* 2. 枠線からはみ出た部分（画像の下側）を「非表示」にする魔法 */
+  overflow: hidden;
+
+  /* 3. 上の余白（高さ）をお好みのサイズに縮める */
+  padding-top: 6rem; /* ➔ 12rem から半分の 6rem にしてみました */
+  padding-bottom: 18rem; /* 下側の余白も少し整えます */
+}
+.info {
+  width: 100%;
+  max-width: 544px;
+  margin: auto;
+  padding: 0 1.5rem;
+  border-spacing: 0;
+}
+.info th,
+.info td {
+  border-bottom: 1px solid #c9c2bc;
+}
+.info th {
+  text-align: left;
+  font-weight: normal;
+  padding: 1rem 0;
+}
+.copyright {
+  background-color: #432;
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 6rem;
+  color: #fff;
+}
+/* デスクトップ版 */
+@media (min-width: 800px) {
+  /* 見出し */
+  .page-title {
+    font-size: 5rem;
+  }
+  .heading-large {
+    font-size: 4rem;
+  }
+  /* ヘッダー */
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+  }
+  .main-nav {
+    font-size: 2rem;
+  }
+  /* HOME */
+
+  .cover-home {
+    background-image: url(../images/p001.png);
+  }
+  .about {
+    margin: 4rem auto 0;
+  }
+  /* フッター */
+  .page-footer {
+    background-image: url(../images/footer.png);
+  }
+}
